@@ -119,6 +119,13 @@ Include student attribution both in an HTML comment and visibly in the footer:
 
 Student Name: Umniah Thweib
 Student ID: 202404940
+Evaluation:
+5/10
+1. heart section not 3d. 
+2. layout issues. 
+3. icons are not svgs. 
+4. animation is not wokring as required
+5. add button not in correct position. 
 
 FINAL INSTRUCTIONS
 
